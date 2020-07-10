@@ -1,6 +1,6 @@
 Welcome to the urly wiki!
 
-- [Takeaways](takeaways.md)
+- [Takeaways](Takeaways)
 
 ### Resources
 
